@@ -1,8 +1,5 @@
 # 🤖 Resume-Based AI Technical Interviewer
 
-> **⚠️ Purpose of this project:** This project is a **prompting playground** — its sole purpose is to explore and experiment with different LLM prompting techniques. The interview application is the vehicle; the real learning is in how prompts are designed, structured, and tuned to produce reliable, structured outputs from a local LLM.
-
----
 
 ## What It Does
 
